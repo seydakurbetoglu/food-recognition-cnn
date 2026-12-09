@@ -75,7 +75,3 @@ python train_model.py
 ## Yapay zeka kullanımı
 
 Bu dokümantasyonun yazımında yapay zeka asistanlarından yararlanılmıştır. Model, eğitim ve sonuçlar bana aittir ve yukarıdaki sınırlılıklarla birlikte ölçüldüğü haliyle sunulmuştur.
-
-## Yazar
-
-Şeydanur Kurbetoğlu, Bilgisayar Mühendisliği mezunu, Bitlis Eren Üniversitesi
