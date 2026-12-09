@@ -75,7 +75,3 @@ python train_model.py
 ## AI usage
 
 AI assistants were used to help write this documentation. The model, training and results are my own work and are reported as measured, including the limitations above.
-
-## Author
-
-Şeydanur Kurbetoğlu, Computer Engineering graduate, Bitlis Eren University
